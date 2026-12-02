@@ -1,0 +1,103 @@
+
+# Project Title
+
+A brief description of what this project does and who it's for
+
+# Airlines-Dashboard
+
+### Dashboard Link : https://app.powerbi.com/groups/me/reports/384d017e-e935-44dc-9e7d-1626c1a36de1/ReportSection
+
+## Problem Statement
+
+This dashboard helps the airlines understand their customers better. It helps the airlines know if their customers are satisfied with their services. Through different ratings, they get to know their improvement area, & thus they can improve their services by identifying these area. It also lets them know the average delay & departure time, thus since by using this dashboard they have identified this problem, they can further work on factors responsible for these unwanted delays.
+
+Since, number of neutral/dissatisfied customers (almost 57 %) are more than satisfied customers (around 43 %), thus in all they must work on improving their services. 
+
+Also since average delay in arrival & departure both is 15 minutes, thus they must try to reduce it.
+
+
+### Steps followed 
+
+- Step 1 : Creating Amazon S3 Bucket & loading data into it
+- Step 2 : Creating the Role
+- Step 3 : Creating the Integration Object & updating the Trust Policy
+- Step 4 : Loading Data into Snowflake
+- Step 5 : Understanding data and transforming it using Snowflake.
+
+            create table agriculture as
+            select * from pbi_dataset;
+
+
+            select * from agriculture;
+
+
+            update agriculture
+            set rainfall = 1.1*rainfall;
+
+            update agriculture
+            set area = 0.9*area;
+
+            select * from agriculture;
+
+
+            //Year 2004 & 2009 - Y1
+            //Year 2010 & 2015 - Y2
+            //Year 2016 & 2019 - Y3
+
+            ALTER TABLE Agriculture
+            add Year_Group String;
+
+            select * from agriculture;
+
+            //1st update
+            update agriculture
+            set year_group = 'Y1'
+            where year >=2004 and year<=2009
+
+            //2nd update
+            update agriculture
+            set year_group = 'Y2'
+            where year >=2010 and year<=2015
+
+
+            //3rd Update
+            update agriculture
+            set year_group = 'Y3'
+            where year >=2016 and year<=2019
+
+
+            select * from agriculture;
+       
+- Step 6 : Adding Rainfall Groups column
+
+            //Rainfall_Groups
+            //Min 255 Max 4103
+
+            //rainfall 255 & 1200 - Low
+            //rainfall 1200 2800 - Medium
+            //Rainfall 2800 & 4103 - High
+
+            alter table agriculture
+            add rainfall_groups string;
+
+            select * from agriculture;
+
+            //1st Update
+            update agriculture
+            set rainfall_groups = 'Low'
+            where rainfall>=255 and rainfall<1200
+
+            //2nd update
+            update agriculture
+            set rainfall_groups = 'Medium'
+            where rainfall >=1200 and rainfall<2800
+
+            //3rd update
+            update agriculture
+            set rainfall_groups='High'
+            where rainfall >=2800
+
+            select * from agriculture;
+
+- Step 7 : Adding Rainfall Analysis page in the Power Bi
+<img width="1857" height="881" alt="Screenshot 2026-12-02 094849" src="https://github.com/user-attachments/assets/29c118c9-b691-4ad4-8903-fca3b9765329" />
