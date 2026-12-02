@@ -108,3 +108,6 @@ Also since average delay in arrival & departure both is 15 minutes, thus they mu
 <img width="1865" height="805" alt="hum" src="https://github.com/user-attachments/assets/52d9c8b2-6b2d-44a9-bdb3-953d6b79260b" />
 
 <img width="1857" height="807" alt="yield" src="https://github.com/user-attachments/assets/164c4407-6f1a-43bc-91be-fc6625dbc835" />
+
+- Step 9 : Publishing the report to Power Bi Service
+<img width="1647" height="755" alt="publish" src="https://github.com/user-attachments/assets/c3c0e8e0-48e6-4ba8-af17-5a9307708ba1" />
