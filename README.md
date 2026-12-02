@@ -1,19 +1,15 @@
 
-# Project Title
+# Climate for Crops Analytics Dashboard | AWS + Snowflake + Power BI
 
-A brief description of what this project does and who it's for
+An end-to-end cloud analytics project that ingests historical climate data with respect to various crops into AWS, transforms and models it in Snowflake, and visualizes climate trends, regional patterns, and seasonal variations through an interactive Power BI dashboard.
 
-# Airlines-Dashboard
+# Climate for Crops Analytics Dashboard
 
 ### Dashboard Link : https://app.powerbi.com/groups/me/reports/384d017e-e935-44dc-9e7d-1626c1a36de1/ReportSection
 
 ## Problem Statement
 
-This dashboard helps the airlines understand their customers better. It helps the airlines know if their customers are satisfied with their services. Through different ratings, they get to know their improvement area, & thus they can improve their services by identifying these area. It also lets them know the average delay & departure time, thus since by using this dashboard they have identified this problem, they can further work on factors responsible for these unwanted delays.
-
-Since, number of neutral/dissatisfied customers (almost 57 %) are more than satisfied customers (around 43 %), thus in all they must work on improving their services. 
-
-Also since average delay in arrival & departure both is 15 minutes, thus they must try to reduce it.
+Built an end-to-end cloud analytics solution to analyze historical climate data. Stored raw data in Amazon S3, performed data loading and SQL-based transformations in Snowflake, and developed an interactive Power BI dashboard to analyze climatic conditions trends by year and region. The project demonstrates skills in cloud data engineering, data warehousing, SQL, data modeling, and BI reporting.
 
 
 ### Steps followed 
