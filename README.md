@@ -101,3 +101,10 @@ Also since average delay in arrival & departure both is 15 minutes, thus they mu
 
 - Step 7 : Adding Rainfall Analysis page in the Power Bi
 <img width="1857" height="881" alt="Screenshot 2026-12-02 094849" src="https://github.com/user-attachments/assets/29c118c9-b691-4ad4-8903-fca3b9765329" />
+
+- Step 8 : Adding Other Pages to the Power Bi report
+<img width="1870" height="857" alt="temp" src="https://github.com/user-attachments/assets/f16aeef0-dc15-4996-ba9c-49188dcc604f" />
+
+<img width="1865" height="805" alt="hum" src="https://github.com/user-attachments/assets/52d9c8b2-6b2d-44a9-bdb3-953d6b79260b" />
+
+<img width="1857" height="807" alt="yield" src="https://github.com/user-attachments/assets/164c4407-6f1a-43bc-91be-fc6625dbc835" />
